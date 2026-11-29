@@ -6,6 +6,9 @@ on:
     branches:
       - dev
       - 'feature-1'
+  pull_request:
+    branches:
+      - main
 
 jobs:
   job1:
